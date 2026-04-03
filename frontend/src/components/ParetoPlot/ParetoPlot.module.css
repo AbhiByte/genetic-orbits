@@ -1,0 +1,44 @@
+.container {
+  background: #0f1117;
+  border: 1px solid #1e2332;
+  border-radius: 8px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.title {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.axis {
+  font-size: 0.65rem;
+  color: #475569;
+}
+
+.slider {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sliderLabel {
+  font-size: 0.7rem;
+  color: #64748b;
+  min-width: 48px;
+}
+
+.rangeInput {
+  flex: 1;
+}

@@ -1,0 +1,24 @@
+.root {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  height: 100vh;
+  background: #060810;
+  color: #e2e8f0;
+  font-family: 'Inter', 'SF Pro Text', system-ui, sans-serif;
+  overflow: hidden;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+  overflow-y: auto;
+  border-right: 1px solid #1e2332;
+}
+
+.viewer {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+}

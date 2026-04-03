@@ -1,0 +1,91 @@
+.panel {
+  background: #0f1117;
+  border: 1px solid #1e2332;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #e2e8f0;
+  letter-spacing: 0.05em;
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.field label {
+  font-size: 0.78rem;
+  color: #94a3b8;
+}
+
+.field select,
+.field input[type="range"] {
+  width: 100%;
+  background: #1a1f2e;
+  border: 1px solid #2d3748;
+  border-radius: 4px;
+  color: #e2e8f0;
+  padding: 4px 6px;
+  font-size: 0.8rem;
+}
+
+.actions {
+  margin-top: 4px;
+}
+
+.startBtn,
+.stopBtn {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.startBtn {
+  background: #22c55e;
+  color: #000;
+}
+
+.stopBtn {
+  background: #ef4444;
+  color: #fff;
+}
+
+.startBtn:hover,
+.stopBtn:hover {
+  opacity: 0.85;
+}
+
+.statusBadge {
+  font-size: 0.7rem;
+  text-align: center;
+  padding: 3px 8px;
+  border-radius: 99px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 600;
+}
+
+.statusBadge[data-status="running"]   { background: #1d4ed8; color: #bfdbfe; }
+.statusBadge[data-status="completed"] { background: #14532d; color: #86efac; }
+.statusBadge[data-status="error"]     { background: #7f1d1d; color: #fca5a5; }
+.statusBadge[data-status="cancelled"] { background: #374151; color: #9ca3af; }
